@@ -1,0 +1,1 @@
+Abundus Wealth — static site. Open index.html to preview. Deploy to Netlify via Add new site -> Deploy manually -> drag-and-drop the folder.

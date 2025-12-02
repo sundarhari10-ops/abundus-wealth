@@ -1,0 +1,5 @@
+# Ignore common OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/

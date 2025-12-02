@@ -1,0 +1,26 @@
+/* styles.css - Abundus Wealth (Blue bg + Gold text) */
+:root{--bg:#07203a;--gold:#D4AF37;--muted:#c7cdd4;--card:#082838;--radius:12px;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto,'Helvetica Neue', Arial;}
+html,body{height:100%;background:var(--bg);color:var(--gold);-webkit-font-smoothing:antialiased;}
+a{color:var(--gold);text-decoration:none;}
+.container{max-width:1100px;margin:0 auto;padding:32px;}
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid rgba(255,255,255,0.04);}
+.brand{display:flex;align-items:center;gap:14px;}
+.logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--gold);font-size:18px;border:1px solid rgba(255,255,255,0.03);}
+.nav a{margin-left:18px;color:var(--gold);opacity:0.95;font-weight:600;}
+.cta{background:transparent;border:1px solid var(--gold);padding:10px 14px;border-radius:10px;font-weight:700;}
+.hero{padding:48px 0;display:flex;gap:32px;align-items:flex-start;}
+.hero-left{flex:1;}
+.h-tag{color:var(--gold);font-weight:700;margin-bottom:8px;opacity:0.95;}
+.h1{font-size:42px;line-height:1.05;margin-bottom:14px;color:var(--gold);font-weight:700;}
+.h-desc{color:var(--muted);margin-bottom:20px;max-width:740px;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px;}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.25);border:1px solid rgba(255,255,255,0.03);color:var(--gold);}
+.section{margin-top:28px;}
+.section h2{font-size:24px;color:var(--gold);margin-bottom:10px;}
+.section p{color:var(--muted);line-height:1.6;}
+.footer{border-top:1px solid rgba(255,255,255,0.04);padding:28px 0;margin-top:40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;align-items:center;}
+.contact-form{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;}
+input,textarea,select{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);margin-top:8px;margin-bottom:12px;background:transparent;color:var(--gold);}
+.btn{background:var(--gold);color:var(--bg);padding:10px 14px;border-radius:10px;border:none;font-weight:700;cursor:pointer;}
+@media (max-width:900px){ .hero{flex-direction:column;} .nav{display:none;} .h1{font-size:28px;} }
